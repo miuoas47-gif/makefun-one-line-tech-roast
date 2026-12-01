@@ -1,0 +1,1 @@
+Autocorrect changed 'deploy' to 'destroy', and honestly, production couldn't tell the difference.
